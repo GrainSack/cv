@@ -264,3 +264,5 @@ body{font-size:16px}
 .giscus-frame{width:100%;border:0}
 .guestbook-dialog-links{display:flex;flex-wrap:wrap;gap:15px 25px;border-top:1px solid var(--line);padding-top:20px;margin-top:20px;font-size:13px;color:var(--accent)}
 @media(max-width:540px){#guestbook-dialog{padding:21px}.guestbook-dialog-header h2{font-size:24px}}
+
+.identity-actions{flex-wrap:wrap;row-gap:12px}.identity-actions a{white-space:nowrap}
